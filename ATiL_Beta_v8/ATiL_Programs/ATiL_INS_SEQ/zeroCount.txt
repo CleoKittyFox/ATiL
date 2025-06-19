@@ -1,0 +1,9 @@
+next:
+grb
+out
+
+decrement:
+dec ACC
+jlz next
+out
+jmp decrement

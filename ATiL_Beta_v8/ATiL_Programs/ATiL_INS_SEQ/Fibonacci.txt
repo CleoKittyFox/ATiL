@@ -1,0 +1,22 @@
+# Setup Program
+MOV 0 MEM1
+MOV 1 MEM2
+
+# Begin Fibonacci
+BEGIN:
+ADD MEM1
+OUT
+
+# Check if End
+SUB 144
+JEZ END
+ADD 144
+
+MOV MEM2 MEM1
+MOV ACC MEM2
+
+# Create Another Number
+JMP BEGIN
+
+# End Program
+END:
