@@ -1,0 +1,11 @@
+start:
+grb
+
+slz output
+
+neg
+jmp start
+
+output:
+out
+rfs

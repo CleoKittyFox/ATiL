@@ -1,0 +1,5 @@
+start:
+grb
+add 5
+out
+jmp start

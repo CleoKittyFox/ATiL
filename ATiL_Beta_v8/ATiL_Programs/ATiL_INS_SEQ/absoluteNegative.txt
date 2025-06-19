@@ -1,0 +1,7 @@
+start:
+grb
+jlz end
+neg
+end:
+out
+jmp start

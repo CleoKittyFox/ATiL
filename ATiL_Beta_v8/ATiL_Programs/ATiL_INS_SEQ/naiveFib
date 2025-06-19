@@ -1,0 +1,26 @@
+mov 0 acc
+out
+mov 1 acc
+out
+mov 1 acc
+out
+mov 2 acc
+out
+mov 3 acc
+out
+mov 5 acc
+out
+mov 8 acc
+out
+mov 13 acc
+out
+mov 21 acc
+out
+mov 34 acc
+out
+mov 55 acc
+out
+mov 89 acc
+out
+mov 144 acc
+out
