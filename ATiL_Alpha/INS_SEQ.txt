@@ -1,0 +1,5 @@
+GRB
+JGZ 3
+NEG
+OUT
+JMP 0
